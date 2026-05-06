@@ -1,0 +1,1 @@
+ADB_PATH = r"C:\Semester_Implementations_1\platform-tools\adb.exe"
